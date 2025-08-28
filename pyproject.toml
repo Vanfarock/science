@@ -7,11 +7,12 @@ requires-python = ">=3.13"
 dependencies = ["argparse>=1.4.0", "pygame>=2.6.1"]
 
 [project.scripts]
-random-walk-2d = "modules.markov_chains.bin.random_walk_2d:main"
-simple-weather-prediction = "modules.markov_chains.bin.simple_weather_prediction:main"
-pagerank-aka-1998-google-simulation = "modules.markov_chains.bin.pagerank_aka_1998_google_simulation:main"
-pagerank-aka-1998-google-deterministic = "modules.markov_chains.bin.pagerank_aka_1998_google_deterministic:main"
-text-generation = "modules.markov_chains.bin.text_generation:main"
+markov-chains-random-walk-2d = "modules.markov_chains.bin.random_walk_2d:main"
+markov-chains-simple-weather-prediction = "modules.markov_chains.bin.simple_weather_prediction:main"
+markov-chains-pagerank-aka-1998-google-simulation = "modules.markov_chains.bin.pagerank_aka_1998_google_simulation:main"
+markov-chains-pagerank-aka-1998-google-deterministic = "modules.markov_chains.bin.pagerank_aka_1998_google_deterministic:main"
+markov-chains-text-generation = "modules.markov_chains.bin.text_generation:main"
+horn-clauses-representation = "modules.horn_clauses.bin.representation:main"
 
 [tool.uv]
 package = true
