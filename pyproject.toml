@@ -21,5 +21,8 @@ package = true
 project-includes = ["./src/**/*"]
 project-excludes = ['**/*venv/**\*']
 
+[tool.ty.environment]
+root = ["./src"]
+
 [dependency-groups]
-dev = ["pyrefly>=0.28.1", "ruff>=0.12.9"]
+dev = ["ruff>=0.12.9", "ty>=0.0.29"]

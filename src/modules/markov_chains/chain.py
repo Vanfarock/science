@@ -5,7 +5,9 @@ class MarkovState:
     def __hash__(self):
         return hash(self.name)
 
-    def __eq__(self, other: "MarkovState") -> bool:
+    def __eq__(self, other: object) -> bool:
+        if not isinstance(other, MarkovState):
+            return False
         return self.name == other.name
 
     def __str__(self) -> str:

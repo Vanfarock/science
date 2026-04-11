@@ -110,7 +110,7 @@ class Pattern:
         return self.substitute(substitution)
 
     def __str__(self):
-        return f"{self.name}({', '.join(map(str, self.args))})"
+        return f"{self.name}({', '.join(str(a) for a in self.args)})"
 
 
 class Rule:
@@ -178,7 +178,8 @@ class Rule:
                     derived_pattern = self.head.substitute(subs)
                     if derived_pattern and not derived_pattern.has_variables():
                         new_fact = Fact(
-                            derived_pattern.name, list(map(str, derived_pattern.args))
+                            derived_pattern.name,
+                            [str(a) for a in derived_pattern.args],
                         )
                         if new_fact not in inferred:
                             print(f"New Fact: {new_fact}")
@@ -188,4 +189,4 @@ class Rule:
         return list(inferred)
 
     def __str__(self):
-        return f"{self.head} :- {', '.join(map(str, self.body))}"
+        return f"{self.head} :- {', '.join(str(p) for p in self.body)}"
